@@ -8,7 +8,7 @@ Folders explanations :
 - Events : Contains files for TASing events, such TAS contests or TAS puzzles
 - Personnal Projects : TASes made by myself
 
-For Collaborations I participated in and big projects that don't fit this repo, check out the lists below
+For Collaborations I participated organised, contributed to and big projects that don't fit this repo, check out the lists below
 
 Collaborations :
 - [Crystalarium Mindash](https://github.com/ratatouy/Crystalarium-Mindash-TAS)
@@ -19,9 +19,11 @@ Collaborations :
 Big Solo Project :
 - [100x Gravity](https://github.com/ratatouy/100G_TAS)
 
-Participated in Collabs :
+Contributed in :
 - [Crossover Collab](https://github.com/ella-TAS/ella-TAS/tree/HEAD/Crossover-Collab/Maps) : Collab with [@ella-TAS](https://github.com/ella-TAS/ella-TAS) on [Just a Dream (youtube link)](https://youtu.be/9EAj0BImuhY)
 - [Ultra Jump Mindash](https://github.com/CelerityTAS/UltraJumpMindashTAS) : Drafted [2A (youtube link)](https://youtu.be/pQGTp9CTbMY)
+- [Breeze Contest](https://github.com/toster-3/Breeze-Contest-TAS) : Collab with many TASers on [Heartside (youtube link)](https://www.youtube.com/watch?v=C909zyZBZpg)
+- 
 
 TAS files to find : 
 - [Def not last minute tas frfr](https://youtu.be/YMAnXISDhjw)
@@ -36,4 +38,5 @@ TAS files to find :
 - [Commencement FC](https://youtu.be/nxjSe7vPbtE)
 - [Enclosed Mindash](https://www.youtube.com/watch?v=01MXOx2mUvI)
 - [I'm Ready](https://www.youtube.com/watch?v=q2IB8H2JyI0)
-- []()
+- Flutterbird
+- seasian

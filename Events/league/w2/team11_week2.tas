@@ -1,0 +1,206 @@
+RecordCount: 778
+
+# Collect all berries (3) in the provided map.  Theo MUST press the button near the Huge Mess switch.
+# Timing ends upon exiting the level via the blue heart.
+# Dying is BANNED.  Save and quitting or otherwise exiting the level is also banned.
+# Thanks to Marlin for allowing me to use his map ^_^
+
+console load insanelynicemap
+   1
+
+#lvl_11 (0)
+  36
+# theres probably more timesave here
+   7,L,J
+  11,L,Z
+   7,L,J
+  14,L,Z
+   1,R,J
+   5,R,D,X
+#0:00.612(36)
+  13,R,G
+  18,R,J,G
+  11,R,G
+   7,R,J,G
+  40
+
+#lvl_1
+   4,R,J,G
+   1,R,G
+   1,R
+# no idea how to optimize this
+  14,R,U,X
+  41,R,D,G
+   8,R,D,G
+   4,R,G
+   1,R,D,G
+   4,R,G
+   1,R,D,G
+   1,R
+#0:03.434(202)
+#could be a couple more px right
+  10,L,D,X
+   1,R,J
+   6,R
+   1,R,J
+  10,R,D,X
+  13,R,G
+   6,R,J,G
+   7,R,G
+   2,R,J,G
+   5,R,G
+   4,R,J,G
+   1,R,G
+   1,R,J,G
+  11,R,K,G
+  16,R,G
+   1,R,J,G
+   3,R,J
+  14,L,D,X
+   1,R,J
+   5,R,D,X
+   1,R,K,G
+   5,R
+   2,R,J
+   8,R
+   1,R,J
+   5,R,D,X
+  13,R,G
+   3,R,K,G
+  11,R,G
+   6,R,J,G
+   5,R,G
+   4,R,J,G
+  15,R,K,G
+   2
+   5,R,D,X
+#0:06.596(388)
+ 103
+# wait 1f for berry1 cycle
+   1
+  13,R,D,X
+   2,L,J
+   5,L,D,X
+  13,L,G
+  26,L,J,G
+   1,L
+  14,L,U,X
+   2,L,J,G
+   7,L
+  10,L,Z
+   4,L,J
+   1,L,K,G
+   4,L
+  10,L,J
+# need earlier cycle to save time here i think
+  10,R,D,X
+   4,R,J
+   5,R,K,G
+   4,R
+  15,R,D,X
+  13,D
+   4,L,D
+   7,L
+  14,L,Z
+   1,L,J
+   5,L,D,X
+  13,L,G
+   3,L,J,G
+   4,L,G
+   2,L,J,G
+  11,L,G
+   1,L,J,G
+  14,L,G
+   4,L,J,G
+   5,L,G
+   1,L,J,G
+  10,L,G
+   7,L
+   1,L,J
+   2,L
+   2
+  12,R,D,X
+   1,L,J
+   2,L
+  10,L,D,X
+# theres gotta be a better way to get speed here
+  16,L,G
+  17,L,J,G
+   3,L
+   7,U,X
+   5,L,J
+  22
+
+  11,L,D
+   1,L
+   1
+   6,L
+   1,L,D
+   6,R,D,X
+   1,L,J
+  13,L,G
+  10,L,J,G
+   7,L,G
+   2,L,J,G
+   6,L,G
+   3,L,J,G
+   2,L,G
+   1,L,J,G
+# likely to have timesave
+   1,L,G
+   9,G
+  40
+#0:16.150(950)
+
+#lvl_11 (1)
+   1,D
+  14,R,D,X
+   1,L,J
+   5,L,D,X
+  13,L,G
+   1,L,J,G
+  18,L,G
+   3,L,D,G
+   2,L,G
+   1,L,J,G
+   4,L,G
+   2,L,J,G
+   2,L,G
+   5,L,J,G
+   1,L,J
+  15,D,X
+   1,D
+   1,R,D
+   1,L
+   1,L,J
+  10,R,X
+  10,R,J
+   8,L,K
+# couldn't find a better way to setup the 6f subpx for the theo instant bhop
+   5,L,Z
+   1,L,J
+   4
+   2,J
+   1
+   1,L,J
+   3,J
+   1,L
+   8,L,J
+   4,Z
+   1,L,J
+  14,L,J,G
+   1,L,K,G
+  40
+#0:19.074(1122)
+
+#lvl_12
+   6,L,K
+   1,R,K
+   4,L,K
+   5,L
+  15,L,Z,A
+ 135
+
+ChapterTime: 0:21.641(1273)
+#0:22.134(1302)
+   1

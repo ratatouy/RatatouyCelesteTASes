@@ -1,0 +1,111 @@
+RecordCount: 468
+Set DashMode Two
+
+# Touch all blue torches in 5A b-01, starting from the position provided in the file.  You have 2 dashes.
+# Timing ends on the first frame (NoControl(40)) you touch ANY screen transition after touching all torches.
+# Dying is allowed, save and quitting or otherwise exiting the map is banned.
+
+console load 5 3676 -216
+   1
+
+# Start
+  36
+
+#lvl_b-01b
+   1,L,J
+  12,L
+  15,D,X
+   1,R
+   1,R,D,J,G
+   3,K,G
+  12,L,U,X
+   3,L,J,G
+   4,L,K,G
+  40
+
+#lvl_b-01
+   8,L,K,G
+   5,L
+   6,L,J
+   3,L
+  31,L,D
+   9,L,X
+   1,J
+   2,K,G
+   3,J,G
+   3
+   7,R,U,X
+   1,R,J,G
+  21,R,D
+  24,D
+   6,L
+  18,L,D
+   1,L
+  14,L,D,X
+   1,L,J
+   7,L
+   4,L,J
+  14,L,D,X
+   4,L,J
+  15,U,X
+   3,R,J
+  10,L,Z
+  12,R,J
+   1,R
+   3,R,J
+   1,J
+  15,R,U,X
+   6,L,J
+  10,R,Z
+   5,L,J
+  15,L,D,X
+  11,L,Z
+   6,L,J
+  15,U,X
+  15,U,C
+   2,L,J,G
+   3,R
+   1,L,J,G
+   7,L
+   4,L,Z
+   3,L,J
+   5,L
+   3
+  15,L,D,X
+  23,R,D
+   3,R
+   1,D
+   1,R,D
+   4,R
+   3,L,J
+   1,L
+   5,L,Z
+   1,L,J
+   9,L,D
+  15,D,X
+  13,L,D,C
+   2,L,J
+   3,L
+  14,L,U,X
+   2,J,G
+   3,R,J
+  15,U,X
+  15,R,J
+   8,R
+   3,R,J
+   2,R,K,G
+   6,R
+   1
+   4,X
+  11,L,J
+   7,L,U,Z
+   8,L,J,G
+   5,L
+   2,L,J
+   1,L
+  14,U,X
+  15,J
+  14,U,X
+  15,J
+
+MidwayFileTime: 0:11.577(681)

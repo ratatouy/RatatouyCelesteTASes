@@ -1,0 +1,74 @@
+RecordCount: 73
+
+console load 2 3
+   1
+
+AutoInput, 1
+EvalLua, if player and get('Player.forceMoveXTimer')[0] <= 0 then set('Player.forceMoveXTimer', '1000' ); set('Player.forceMoveX', '-1') end
+StartAutoInput
+
+#lvl_3
+  32
+   1,S,N
+   1,D,J
+  34
+
+
+# REPLACE WITH INPUTS
+#########
+***S
+  20,R,U,Z
+   6,R,J
+   9,R
+***
+  15,R,X
+  19,R,U,Z
+***
+   6,R
+   1,R,J
+   1,R
+   5,U,X
+   5,R,J
+***
+   2,R,K
+   4,R
+   1,R,J
+  11,R,K
+***
+  12,L,J
+   5,K,G
+   1,J
+  40
+
+#lvl_4
+***
+   1,L,J,G
+  10,L
+   4,L,D,X
+***
+   1,L,J
+   7,L
+   3,L,J
+  21,L,U,Z
+   4,L,J
+***
+   1,L,K
+   8,L
+  31,L,U,Z
+***
+   1,L,J
+  12,U,X
+  40
+
+#lvl_5
+ 100,R,J
+#########
+
+
+   1,S,N
+   1,D,J
+  18
+
+EndAutoInput
+
+MidwayChapterTime: 0:01.258(74)

@@ -12,7 +12,7 @@ Collaborations :
 
 Participations :
 - [Crossover Collab](https://github.com/ella-TAS/ella-TAS/tree/HEAD/Crossover-Collab/Maps) : Collab with [@ella-TAS](https://github.com/ella-TAS/ella-TAS) on [Just a Dream (youtube link)](https://youtu.be/9EAj0BImuhY)
-- [Ultra Jump Mindash](https://github.com/CelerityTAS/UltraJumpMindashTAS) : Drafted [2A (youtube link)](https://youtu.be/pQGTp9CTbMY )
+- [Ultra Jump Mindash](https://github.com/CelerityTAS/UltraJumpMindashTAS) : Drafted [2A (youtube link)](https://youtu.be/pQGTp9CTbMY)
 
 TASes to Find : 
 - [Def not last minute tas frfr](https://youtu.be/YMAnXISDhjw)

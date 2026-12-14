@@ -15,10 +15,10 @@ Participations :
 - [Ultra Jump Mindash](https://github.com/CelerityTAS/UltraJumpMindashTAS) : Drafted [2A (youtube link)](https://youtu.be/pQGTp9CTbMY )
 
 TASes to Find : 
-[Def not last minute tas frfr](https://youtu.be/YMAnXISDhjw)
-[Deeper Mindash](https://youtu.be/3yaoblxdTAM)
-[DEJA VU](https://youtu.be/7xbYkX2dNTk)
-[Mausoleum (Mindash+Misc)](https://youtu.be/yXQeuoB8i7g)
+- [Def not last minute tas frfr](https://youtu.be/YMAnXISDhjw)
+- [Deeper Mindash](https://youtu.be/3yaoblxdTAM)
+- [DEJA VU](https://youtu.be/7xbYkX2dNTk)
+- [Mausoleum (Mindash+Misc)](https://youtu.be/yXQeuoB8i7g)
 []()
 []()
 []()

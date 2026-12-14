@@ -3,7 +3,12 @@ This repository contains or refers to most of the Celeste TASes I have made or p
 
 Not all of my TASes are there, some I deemed too small to put in there, and some I have sadly lost (and it makes me really unhappy)
 
-The files directly in the repo are TASes I made myself, for the collabs or other TASes I think didn't fit this repo, check the list below
+Folders explanations :
+- CollabsNoRepo : Contains TASes made with other TASers that don't have a dedicated repository
+- Events : Contains files for TASing events, such TAS contests or TAS puzzles
+- Personnal Projects : TASes made by myself
+
+For Collaborations I participated in and big projects that don't fit this repo, check out the lists below
 
 Collaborations :
 - [Crystalarium Mindash](https://github.com/ratatouy/Crystalarium-Mindash-TAS)

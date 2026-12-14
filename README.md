@@ -1,6 +1,6 @@
 # CelesteTASes
-This repository contains or refers to most of the Celeste TASes I have made or participated in.
-Not all of my TASes are there, some I deemed too small to put in there, and some I have sadly lost (And it makes me really unhappy)
+This repository contains or refers to most of the Celeste TASes I have made or participated in.\n
+Not all of my TASes are there, some I deemed too small to put in there, and some I have sadly lost (and it makes me really unhappy)
 
 Collaborations :
 - [Crystalarium Mindash](https://github.com/ratatouy/Crystalarium-Mindash-TAS)

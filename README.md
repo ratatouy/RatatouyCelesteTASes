@@ -1,6 +1,9 @@
 # CelesteTASes
 This repository contains or refers to most of the Celeste TASes I have made or participated in.
+
 Not all of my TASes are there, some I deemed too small to put in there, and some I have sadly lost (and it makes me really unhappy)
+
+The files directly in the repo are TASes I made myself, for the collabs or other TASes I think didn't fit this repo, check the list below
 
 Collaborations :
 - [Crystalarium Mindash](https://github.com/ratatouy/Crystalarium-Mindash-TAS)
@@ -8,13 +11,14 @@ Collaborations :
 - [Spark in the Machine](https://github.com/ratatouy/Spark-in-the-Machine-TAS)
 - [P2P Conlab](https://github.com/ratatouy/P2P-Conlab-TAS)
 
-[100x Gravity](https://github.com/ratatouy/100G_TAS)
+Big Solo Project :
+- [100x Gravity](https://github.com/ratatouy/100G_TAS)
 
-Participations :
+Participated in Collabs :
 - [Crossover Collab](https://github.com/ella-TAS/ella-TAS/tree/HEAD/Crossover-Collab/Maps) : Collab with [@ella-TAS](https://github.com/ella-TAS/ella-TAS) on [Just a Dream (youtube link)](https://youtu.be/9EAj0BImuhY)
 - [Ultra Jump Mindash](https://github.com/CelerityTAS/UltraJumpMindashTAS) : Drafted [2A (youtube link)](https://youtu.be/pQGTp9CTbMY)
 
-TASes to Find : 
+TAS files to find : 
 - [Def not last minute tas frfr](https://youtu.be/YMAnXISDhjw)
 - [Deeper Mindash](https://youtu.be/3yaoblxdTAM)
 - [DEJA VU](https://youtu.be/7xbYkX2dNTk)
